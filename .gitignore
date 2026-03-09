@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build/runtime artifacts
+output/
+tmp/
+
+# Local clones / experiments
+external/
+.claude/
+
+# OS files
+.DS_Store

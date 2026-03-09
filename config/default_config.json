@@ -1,0 +1,55 @@
+{
+  "project": {
+    "name": "European Cross-Commodity Risk Pack",
+    "owner_name": "Udbhav Agarwal",
+    "owner_email": "udbhava3@gmial.com",
+    "base_currency": "EUR",
+    "timezone": "Europe/Berlin"
+  },
+  "run": {
+    "history_days": 365,
+    "output_dir": "output",
+    "sample_mode_if_missing_credentials": true
+  },
+  "countries": {
+    "g7_plus": ["US", "CA", "GB", "DE", "FR", "IT", "JP", "CN", "IN", "MY"],
+    "currency_map": {
+      "US": "USD",
+      "CA": "CAD",
+      "GB": "GBP",
+      "DE": "EUR",
+      "FR": "EUR",
+      "IT": "EUR",
+      "JP": "JPY",
+      "CN": "CNY",
+      "IN": "INR",
+      "MY": "MYR"
+    }
+  },
+  "europe": {
+    "power_zones": ["DE", "FR", "IT", "ES", "NL", "BE", "AT", "PL", "CZ", "SE"],
+    "zone_clusters": {
+      "NWE": ["DE", "FR", "NL", "BE"],
+      "MED": ["IT", "ES"],
+      "CEE_NORD": ["AT", "PL", "CZ", "SE"]
+    }
+  },
+  "oil_chain": {
+    "products": ["Brent", "WTI", "Gasoline", "Gasoil", "Jet", "FuelOil"]
+  },
+  "metrics": {
+    "composite_weights": {
+      "gas_tightness": 0.24,
+      "carbon_pressure": 0.19,
+      "power_stress": 0.2,
+      "weather_shock": 0.12,
+      "oil_pass_through": 0.1,
+      "fx_macro": 0.15
+    }
+  },
+  "llm": {
+    "enabled": true,
+    "max_input_points": 50,
+    "temperature": 0.1
+  }
+}
